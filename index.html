@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Christmas Fractions — Learning App &amp; Certificate</title>
-<meta name="description" content="Interactive Christmas-themed fractions learning web app for ages 6 to 10 with stories, auto-marked practice, performance analysis, and printable certificates of completion.">
+<title>Christmas Fractions &amp; Geometry Journey</title>
+<meta name="description" content="Interactive Christmas Fractions and Geometry learning web apps for ages 6 to 10 with audio read-aloud, worked examples, performance analysis, and 80%+ Certificates of Completion.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23164234'/%3E%3Cpolygon points='32,10 38,24 54,25 42,35 46,51 32,42 18,51 22,35 10,25 26,24' fill='%23E7A116'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:search" content="A phone-sized practice app that teaches fractions through Christmas characters. Three levels for ages 6 to 10 with short lessons, auto-marked questions, stars and progress. Similar to a kids maths learning game or workbook app.">
@@ -377,6 +377,49 @@ table.st-tbl tr:last-child td{border-bottom:0}
   .st-tbl{min-width:0 !important;font-size:11.5px !important}
 }
 
+/* ========== Audio Controls & Geometry Journey Section ========== */
+.top-tools{display:flex;align-items:center;gap:6px;flex:none}
+.icon-btn.active{background:var(--c1t);border-color:var(--c1);color:var(--c1)}
+.icon-btn.off{opacity:.5}
+.listen-btn{display:inline-flex;align-items:center;gap:5px;background:var(--c1t);color:var(--c1);border:1.5px solid var(--c1);border-radius:99px;padding:4px 11px;font-family:var(--disp);font-size:12.5px;min-height:30px;transition:transform .12s}
+.listen-btn:active{transform:scale(.95)}
+.listen-btn.speaking{background:var(--c1);color:#fff}
+.listen-btn svg{width:14px;height:14px;flex:none}
+
+/* Geometry Card on Home Screen */
+.geo-promo{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:20px;padding:14px;margin-top:12px;color:var(--ink);cursor:pointer;transition:transform .12s,border-color .15s}
+.geo-promo:active{transform:translateY(2px)}
+.geo-promo.unlocked{background:linear-gradient(135deg,#EDF4FF,#F7F3FF);border-color:#2F6FEB;color:#14213D}
+:root[data-theme="dark"] .geo-promo.unlocked{background:linear-gradient(135deg,#162948,#241A3F);border-color:#6B9BFF;color:#EAF0FB}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .geo-promo.unlocked{background:linear-gradient(135deg,#162948,#241A3F);border-color:#6B9BFF;color:#EAF0FB}}
+.geo-promo .badge-ic{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#2F6FEB,#7A3FD1);color:#fff;display:grid;place-items:center;font-size:26px;flex:none}
+.geo-promo.locked .badge-ic{background:var(--line);color:var(--muted)}
+.geo-promo b{display:block;font-family:var(--disp);font-size:18px;line-height:1.2}
+.geo-promo .cp-sub{display:block;font-size:13.5px;color:var(--muted);margin-top:2px;font-weight:700}
+
+/* Celebratory Banner Inside Master Certificate */
+.next-journey-cta{background:linear-gradient(135deg,#1E3A8A,#5B2BB0);color:#fff;border-radius:20px;padding:18px 18px 16px;margin-top:16px;text-align:center;box-shadow:0 8px 24px rgba(30,58,138,.25)}
+.next-journey-cta h3{font-size:22px;color:#fff;margin:0 0 4px}
+.next-journey-cta p{margin:0 auto 12px;font-size:14.5px;opacity:.94;max-width:520px}
+.next-journey-cta .btn{background:linear-gradient(135deg,#F5A524,#E08E0B);color:#2B1B00;font-size:17px;max-width:340px;margin:0 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+
+/* Dedicated #journey-geometry Screen */
+.journey-hero{background:linear-gradient(135deg,#1E3A8A,#2F6FEB 55%,#7A3FD1);color:#fff;border-radius:24px;padding:26px 20px;text-align:center;margin-top:8px;box-shadow:0 10px 28px rgba(30,58,138,.25)}
+.journey-hero .j-ic{font-size:54px;line-height:1;margin-bottom:8px}
+.journey-hero h1{font-size:28px;line-height:1.15;color:#fff}
+.journey-hero p{font-size:15.5px;opacity:.94;max-width:440px;margin:8px auto 0}
+.j-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.j-stat{background:rgba(255,255,255,.16);border-radius:14px;padding:10px 6px}
+.j-stat b{display:block;font-family:var(--disp);font-size:20px;line-height:1.1}
+.j-stat span{font-size:11.5px;opacity:.9}
+.j-lv{display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-left:6px solid var(--jc);border-radius:16px;padding:12px 14px;margin-top:10px}
+.j-lv .j-em{font-size:28px;flex:none}
+.j-lv b{display:block;font-family:var(--disp);font-size:16.5px}
+.j-lv span{display:block;font-size:13px;color:var(--muted)}
+.j-go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border-radius:16px;background:linear-gradient(135deg,#2F6FEB,#7A3FD1);color:#fff;font-family:var(--disp);font-size:20px;text-decoration:none;border:0;margin-top:16px;box-shadow:0 5px 0 rgba(30,58,138,.45)}
+.j-go:active{transform:translateY(2px);box-shadow:0 3px 0 rgba(30,58,138,.45)}
+@media print{.next-journey-cta,.geo-promo,.listen-btn,.top-tools{display:none !important}}
+
 </style>
 </head>
 <body>
@@ -675,12 +718,12 @@ const app=$('#app');
 const av=(w,cls='')=>`<img class="${cls}" src="${AV[w]}" alt="${NAMES[w]}">`;
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 function lockScreen(l,target){paint(l);const L=LEVELS[l-1];
-  app.innerHTML=`<div class="top"><button class="back" data-go="" aria-label="Back">‹</button><h2>Level ${L.id}: ${L.name}</h2>${themeBtn()}</div>
+  app.innerHTML=`<div class="top"><button class="back" data-go="" aria-label="Back">‹</button><h2>Level ${L.id}: ${L.name}</h2>${headerTools()}</div>
   <form class="lk pop" id="lf" autocomplete="off"><div class="pad">${LOCK}</div><h1>Level ${L.id} is locked</h1><p>Ask a grown-up for the password to open ${L.name}.</p>
   <div class="pw"><input id="pw" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Password for level ${L.id}" placeholder="Password"><button type="button" id="sh">Show</button></div>
   <div class="err" id="er" role="alert"></div>
   <div class="ctrl"><button class="btn" type="submit">Unlock</button></div></form>`;
-  const pw=$('#pw');wireTheme();setTimeout(()=>pw.focus({preventScroll:true}),60);
+  const pw=$('#pw');wireTheme();wireAudio();setTimeout(()=>pw.focus({preventScroll:true}),60);
   $('#sh').onclick=()=>{const t=pw.type==='password';pw.type=t?'text':'password';$('#sh').textContent=t?'Hide':'Show'};
   $('#lf').onsubmit=e=>{e.preventDefault();const v=pw.value.trim().toLowerCase();if(sha256('xmas-fractions:'+v)===PWH[l]){unlocked.add(l);saveUnlock();location.hash==='#'+target?route():go(target)}
     else{$('#er').textContent='That is not the password. Try again.';pw.select()}}}
@@ -879,11 +922,11 @@ function computeAnalysis(scope='all',useSample=false){
   const completed=stagesDone===stagesTotal&&stagesTotal>0;
   const avgTime=totalPlays>0?Math.round(totalTime/totalPlays):null;
 
-  // Honours tier
+  // Honours tier (highlights 80%+ mastery)
   let honours='Getting Started',honourCls='progress';
   if(completed){
     if((accuracy!=null?accuracy:starPct)>=90||starPct>=92){honours='Honours with Distinction';honourCls='gold'}
-    else if((accuracy!=null?accuracy:starPct)>=75||starPct>=72){honours='Merit Award';honourCls=''}
+    else if((accuracy!=null?accuracy:starPct)>=80||starPct>=80){honours='Merit Award (80%+)';honourCls=''}
     else{honours='Certificate of Completion';honourCls=''}
   }else if(stagesAttempted>0){
     honours='In Progress';honourCls='progress';
@@ -1201,7 +1244,7 @@ function certView(scope='all'){
   <div class="top">
     <button class="back" data-go="${scope==='all'?'':'l'+scope}" aria-label="Back">‹</button>
     <h2>Certificate &amp; Report</h2>
-    ${themeBtn()}
+    ${headerTools()}
   </div>
 
   <div class="cert-controls no-print">
@@ -1283,6 +1326,12 @@ function certView(scope='all'){
       </div>
     </article>
   </div>
+  ${(d.completed&&scope==='all')||LEVELS.every(L=>L.stages.every((_,i)=>starsOf(L.id,i+1)>=1))?`
+  <div class="next-journey-cta no-print pop">
+    <h3>📐 Next Adventure Unlocked: Geometry!</h3>
+    <p>Amazing job completing <b>Christmas Fractions</b>${d.name&&d.name!=='Christmas Learner'?', '+esc(d.name):''}! You've earned your certificate — now step into <b>Shape Safari, Measure Masters &amp; Geometry Geniuses</b> with audio lessons and 80%+ mastery certificates.</p>
+    <button class="btn" type="button" data-go="journey-geometry">Start Your Geometry Journey →</button>
+  </div>`:''}
 
   <section class="report-panel" aria-label="Detailed performance analysis">
     <div class="report-h">
@@ -1358,7 +1407,7 @@ function certView(scope='all'){
   </section>`;
 
   // Wire controls
-  wireTheme();
+  wireTheme();wireAudio();
   const stu=$('#stu-nm'),tch=$('#tch-nm');
   if(stu)stu.oninput=()=>{if(sampleMode)return;stats.studentName=stu.value;saveStats();$('#live-name').textContent=stu.value.trim()||'Christmas Learner'};
   if(tch)tch.oninput=()=>{if(sampleMode)return;stats.teacherName=tch.value;saveStats();$('#live-teacher').textContent=tch.value.trim()||"Santa's Workshop Academy"};
@@ -1367,13 +1416,113 @@ function certView(scope='all'){
   $('#cp-btn').onclick=()=>copyReportText(computeAnalysis(scope,sampleMode));
   if($('#try-sample'))$('#try-sample').onclick=()=>{sampleMode=true;certView(scope)};
   if($('#ex-sample'))$('#ex-sample').onclick=()=>{sampleMode=false;certView(scope)};
-  if(d.completed&&!sampleMode)burstConfetti();
+  if(d.completed&&!sampleMode){burstConfetti();SFX.fanfare()}
 }
 
-/* ---------- Override routes & views to integrate Certificate & Analytics ---------- */
+/* ---------- Shared Offline Audio Engine (Synced with Geometry) ---------- */
+const AUDIO_KEY='xmas-audio';
+let AUDIO={sfx:true,voice:true};
+try{const a=JSON.parse(localStorage.getItem(AUDIO_KEY)||'null');if(a&&typeof a==='object')AUDIO={sfx:a.sfx!==false,voice:a.voice!==false}}catch(e){}
+const saveAudio=()=>{try{localStorage.setItem(AUDIO_KEY,JSON.stringify(AUDIO))}catch(e){}};
+const canSpeak=()=>typeof window!=='undefined'&&'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
+let _actx=null;
+function getAC(){if(!AUDIO.sfx)return null;try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;if(!_actx)_actx=new C();if(_actx.state==='suspended')_actx.resume();return _actx}catch(e){return null}}
+function playTone(freq,dur,type='sine',vol=0.11,delay=0){const ac=getAC();if(!ac)return;try{const t=ac.currentTime+delay,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(freq,t);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+0.015);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+dur+0.02)}catch(e){}}
+const SFX={
+  tap:()=>playTone(540,0.055,'sine',0.05),
+  correct:()=>{playTone(523.25,0.13,'triangle',0.12,0);playTone(659.25,0.15,'triangle',0.12,0.09);playTone(783.99,0.22,'triangle',0.12,0.18)},
+  near:()=>playTone(440,0.16,'sine',0.09,0),
+  wrong:()=>{playTone(280,0.16,'sine',0.08,0);playTone(220,0.22,'sine',0.07,0.11)},
+  pass:()=>{[523.25,659.25,783.99,1046.5].forEach((f,i)=>playTone(f,0.22,'triangle',0.11,i*0.09))},
+  fanfare:()=>{[[523.25,0],[659.25,0.1],[783.99,0.2],[1046.5,0.34],[783.99,0.48],[1046.5,0.62]].forEach(([f,d],i)=>playTone(f,i===5?0.46:0.18,'triangle',0.12,d))}
+};
+function stopSpeech(){try{if(canSpeak())speechSynthesis.cancel()}catch(e){}document.querySelectorAll('.listen-btn.speaking').forEach(b=>b.classList.remove('speaking'))}
+function cleanSpeech(s){return String(s||'').replace(/<svg[\s\S]*?<\/svg>/gi,' ').replace(/<span class="fr"><b>([^<]+)<\/b><b>([^<]+)<\/b><\/span>/gi,'$1 over $2').replace(/\{(\d+)\s+(\d+)\/(\d+)\}/g,'$1 and $2 over $3').replace(/\{(\d+)\/(\d+)\}/g,'$1 over $2').replace(/<[^>]+>/g,' ').replace(/\*\*/g,'').replace(/×/g,' times ').replace(/÷/g,' divided by ').replace(/−/g,' minus ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim()}
+function speakText(raw,btn){
+  if(!AUDIO.voice||!canSpeak()){showToast(canSpeak()?'Voice is muted — tap the mic icon above to turn it on.':'Read-aloud is not supported in this browser.');return}
+  stopSpeech();const tx=cleanSpeech(raw);if(!tx)return;
+  try{
+    const u=new SpeechSynthesisUtterance(tx);u.rate=0.94;u.pitch=1.02;
+    const vs=speechSynthesis.getVoices();const pref=vs.find(v=>/en[-_](NG|GB)/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));
+    if(pref)u.voice=pref;
+    if(btn){btn.classList.add('speaking');u.onend=u.onerror=()=>btn.classList.remove('speaking')}
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+const ICON_SFX=()=>AUDIO.sfx
+  ?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>'
+  :'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>';
+const ICON_VOICE=()=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>';
+const ICON_EAR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>';
+const listenBtn=(id,label='Listen')=>`<button type="button" class="listen-btn no-print" id="${id}">${ICON_EAR}<span>${label}</span></button>`;
+const headerTools=()=>`<div class="top-tools no-print"><button class="icon-btn ${AUDIO.sfx?'active':'off'}" id="sfx-tog" type="button" aria-label="Toggle sound effects" title="Sound effects">${ICON_SFX()}</button>${canSpeak()?`<button class="icon-btn ${AUDIO.voice?'active':'off'}" id="vo-tog" type="button" aria-label="Toggle voice read-aloud" title="Read-aloud voice">${ICON_VOICE()}</button>`:''}${themeBtn()}</div>`;
+function wireAudio(){
+  const sb=$('#sfx-tog');if(sb)sb.onclick=()=>{AUDIO.sfx=!AUDIO.sfx;saveAudio();sb.className='icon-btn '+(AUDIO.sfx?'active':'off');sb.innerHTML=ICON_SFX();if(AUDIO.sfx)SFX.tap();showToast(AUDIO.sfx?'Sound effects ON':'Sound effects OFF')};
+  const vb=$('#vo-tog');if(vb)vb.onclick=()=>{AUDIO.voice=!AUDIO.voice;saveAudio();if(!AUDIO.voice)stopSpeech();vb.className='icon-btn '+(AUDIO.voice?'active':'off');showToast(AUDIO.voice?'Read-aloud voice ON':'Read-aloud voice OFF')};
+}
+
+/* ---------- Cross-app Geometry Progress ---------- */
+function readGeoProgress(){
+  let g={};try{g=JSON.parse(localStorage.getItem('geometry.workbook.v1')||'{}')||{}}catch(e){}
+  const p=g.prog||{};let passed=0;
+  Object.values(p).forEach(r=>{if(r&&r.best>=12)passed++});
+  return{passed,total:67,unlockedDirect:!!g.unlockedDirect,started:Object.keys(p).length>0};
+}
+const allFractionsDone=()=>LEVELS.every(L=>L.stages.every((_,i)=>starsOf(L.id,i+1)>=1));
+
+/* ---------- Dedicated Geometry Journey Transition Page (#journey-geometry) ---------- */
+function geometryJourneyView(){
+  paint(0);stopSpeech();
+  const ov=computeAnalysis('all',false);
+  const done=allFractionsDone()||ov.completed;
+  const gp=readGeoProgress();
+  const geoHref=done?'geometry.html':'geometry.html';
+  const showUnlocked=done||sampleMode||gp.unlockedDirect||gp.started;
+  app.innerHTML=`<div class="top"><button class="back" data-go="" aria-label="Back">‹</button><h2>Geometry Journey</h2>${headerTools()}</div>
+  <div class="journey-hero pop">
+    <div class="j-ic">${showUnlocked?'🎉📐':'📐'}</div>
+    <h1>${showUnlocked?'Ready for Your Geometry Journey!':'Next Adventure: Geometry'}</h1>
+    <p>${showUnlocked
+      ?`Congratulations${ov.name&&ov.name!=='Christmas Learner'?', '+esc(ov.name):''}! You completed Christmas Fractions and unlocked all 3 levels of Geometry — complete with audio lessons, worked examples, and 80%+ certificates.`
+      :`Complete all 3 levels of <b>Christmas Fractions</b> and earn your Certificate of Completion to unlock your Geometry adventure!`}</p>
+    <div class="j-stats">
+      <div class="j-stat"><b>3</b><span>Levels</span></div>
+      <div class="j-stat"><b>67</b><span>Stages</span></div>
+      <div class="j-stat"><b>80%+</b><span>Pass Mark</span></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+    <h3 style="font-size:17px;margin-bottom:4px">What awaits in Geometry</h3>
+    <p style="font-size:14px;color:var(--muted);margin:0">With audio read-aloud, sound effects, interactive SVG diagrams, and Stage/Level/Master certificates from <b>O Cube Educational Support</b>.</p>
+    <div class="j-lv" style="--jc:#1F9D55"><span class="j-em">🧭</span><div><b>Level 1: Shape Safari</b><span>Ages 7 to 8 • 12 stages • Lines, angles, polygons &amp; symmetry</span></div></div>
+    <div class="j-lv" style="--jc:#2F6FEB"><span class="j-em">📐</span><div><b>Level 2: Measure Masters</b><span>Ages 8 to 9 • 24 stages • Angles, perimeter, area &amp; solids</span></div></div>
+    <div class="j-lv" style="--jc:#7A3FD1"><span class="j-em">🚀</span><div><b>Level 3: Geometry Geniuses</b><span>Ages 9 to 10 • 31 stages • Angle rules, surface area &amp; volume</span></div></div>
+  </div>
+
+  ${showUnlocked
+    ?`<a class="j-go" href="${geoHref}" id="start-geo-btn">Start Geometry Journey →</a>
+      ${sampleMode?'<p class="note">Previewing unlocked journey screen via Sample Preview — learners see this automatically once they finish Christmas Fractions.</p>':''}`
+    :`<div class="card" style="text-align:center">
+        <div class="bar"><i style="width:${Math.round(ov.stagesDone/ov.stagesTotal*100)}%"></i></div>
+        <p style="margin:8px 0 0;font-weight:800">${ov.stagesDone} of ${ov.stagesTotal} Christmas Fractions stages completed</p>
+        <p style="font-size:13.5px;color:var(--muted);margin:4px 0 12px">Earn at least 1 star in every stage to earn your certificate and unlock Geometry.</p>
+        <button class="btn" style="width:100%" data-go="">Continue Christmas Fractions</button>
+      </div>`}
+  <div style="display:flex;gap:10px;margin-top:12px">
+    <button class="btn alt" style="flex:1;min-height:46px;font-size:15px" data-go="cert">View Fractions Certificate</button>
+    <button class="btn alt" style="flex:1;min-height:46px;font-size:15px" data-go="">Home</button>
+  </div>`;
+  wireTheme();wireAudio();
+  if(showUnlocked){burstConfetti();SFX.fanfare()}
+}
+
+/* ---------- Override routes & views to integrate Certificate, Audio & Geometry ---------- */
 function route(){
+  stopSpeech();
   app.classList.remove('wide');
   const h=location.hash.replace('#','');
+  if(h==='journey-geometry')return geometryJourneyView();
   if(h==='cert')return certView('all');
   const cm=h.match(/^cert-l([1-3])$/);
   if(cm)return certView(cm[1]);
@@ -1386,15 +1535,17 @@ function route(){
 function home(){
   paint(0);
   const ov=computeAnalysis('all',false);
+  const gp=readGeoProgress();
+  const geoOpen=ov.completed||gp.unlockedDirect||gp.started;
   const certCount=LEVELS.filter(L=>L.stages.every((_,i)=>starsOf(L.id,i+1)>=1)).length;
-  app.innerHTML=`<div class="top"><h2>Christmas Fractions</h2><div class="stars">★ ${totalStars()}<small> / ${maxStars}</small></div>${themeBtn()}</div>
-   <div class="hero pop"><h1>Learn fractions with Santa and friends</h1><p>Short lessons, auto-marked questions, stars &amp; printable certificates.</p><div class="team">${['santa','ollie','rosie','sam','ginger'].map(w=>av(w)).join('')}</div></div>
+  app.innerHTML=`<div class="top"><h2>Christmas Fractions</h2><div class="stars">★ ${totalStars()}<small> / ${maxStars}</small></div>${headerTools()}</div>
+   <div class="hero pop"><h1>Learn fractions with Santa and friends</h1><p>Short lessons, audio read-aloud, auto-marked questions &amp; certificates.</p><div class="team">${['santa','ollie','rosie','sam','ginger'].map(w=>av(w)).join('')}</div></div>
    ${LEVELS.map(L=>{const done=L.stages.reduce((a,s,i)=>a+starsOf(L.id,i+1),0),mx=L.stages.length*3;const open=unlocked.has(L.id);return`<button class="lv" data-l="${L.id}" data-go="l${L.id}"><span class="n">${L.id}</span><span style="flex:1;min-width:0"><b>${L.name}</b><span>${L.ages}. ${L.blurb}</span>${open?`<div class="bar" style="--lc:var(--lc)"><i style="width:${done/mx*100}%"></i></div>`:`<span class="lockpill">${LOCK} Locked. Tap to enter the password</span>`}</span></button>`}).join('')}
    <button class="cert-promo" data-go="cert" id="open-cert">
      <span class="badge-ic">${CERT_ICON}</span>
      <span style="flex:1;min-width:0">
        <b>Certificate &amp; Performance Report</b>
-       <span class="cp-sub">${ov.completed?'All levels complete — download your Master Certificate!':'Track accuracy, skill mastery, and earn your certificate.'}</span>
+       <span class="cp-sub">${ov.completed?'All levels complete — download your Master Certificate!':'Track accuracy, 80%+ mastery, and earn your certificate.'}</span>
        <span class="cp-meta">
          <span class="pill ${ov.completed?'gold':'muted'}">${certCount}/3 Level Certs</span>
          ${ov.accuracy!=null?`<span class="pill ok">${ov.accuracy}% Accuracy</span>`:''}
@@ -1402,9 +1553,20 @@ function home(){
        </span>
      </span>
    </button>
-   <p class="note">Works on phone &amp; desktop. Stars and reports are saved on this device.</p>
+   <button class="geo-promo ${geoOpen?'unlocked':'locked'}" data-go="journey-geometry" id="open-geo">
+     <span class="badge-ic">📐</span>
+     <span style="flex:1;min-width:0">
+       <b>Geometry Journey</b>
+       <span class="cp-sub">${geoOpen?'Unlocked! 3 levels • 67 stages • 80%+ certificates &amp; audio.':'Complete Christmas Fractions to unlock Geometry.'}</span>
+       <span class="cp-meta">
+         <span class="pill ${geoOpen?'ok':'muted'}">${geoOpen?'Unlocked →':'Locked'}</span>
+         <span class="pill muted">${geoOpen?`${gp.passed}/${gp.total} Geo Passed`:`${ov.stagesDone}/${ov.stagesTotal} Fractions Done`}</span>
+       </span>
+     </span>
+   </button>
+   <p class="note">Works on phone &amp; desktop. Stars, audio settings &amp; reports stay saved on this device.</p>
    <button class="reset" id="rs">Reset stars &amp; reports</button>${unlocked.size?'<button class="reset" id="rl">Lock all levels again</button>':''}`;
-  wireTheme();
+  wireTheme();wireAudio();
   if($('#rl'))$('#rl').onclick=()=>{unlocked.clear();saveUnlock();home()};
   $('#rs').onclick=()=>{if($('#rs').dataset.s){prog={};save();stats=DEF_STATS();saveStats();home()}else{$('#rs').dataset.s=1;$('#rs').textContent='Tap again to erase all stars & reports'}};
 }
@@ -1412,7 +1574,7 @@ function home(){
 function level(l){
   paint(l);const L=LEVELS[l-1];
   const lv=computeAnalysis(String(l),false);
-  app.innerHTML=`<div class="top"><button class="back" data-go="" aria-label="Back">‹</button><h2>Level ${L.id}: ${L.name}</h2>${themeBtn()}</div>
+  app.innerHTML=`<div class="top"><button class="back" data-go="" aria-label="Back">‹</button><h2>Level ${L.id}: ${L.name}</h2>${headerTools()}</div>
    <div class="lvh pop" style="--lc:${LC[l]}"><h1>${L.ages}</h1><p>${L.blurb}</p></div>
    <button class="cert-promo" data-go="cert-l${l}" style="margin-top:12px">
      <span class="badge-ic" style="width:46px;height:46px;border-radius:14px">${CERT_ICON}</span>
@@ -1423,23 +1585,26 @@ function level(l){
      <span class="pill ${lv.completed?'gold':'muted'}">${lv.completed?'Ready':lv.starPct+'%'}</span>
    </button>
    ${L.stages.map((s,i)=>{const a=stats.attempts[l+'-'+(i+1)];return`<button class="st" data-go="l${l}-s${i+1}">${av(s.who)}<span class="tx"><b>${i+1}. ${s.title}</b><span class="s">${s.sub}${a?` • Best: ${a.bestPct}%`:''}</span></span><span class="stars">${starStr(starsOf(l,i+1))}</span></button>`}).join('')}`;
-  wireTheme();
+  wireTheme();wireAudio();
 }
 
 function stage(l,si){
   paint(l);const L=LEVELS[l-1],S_=L.stages[si-1];let slide=0;
   const SL=[...(STORY[l+'-'+si]||[]).map(x=>({story:1,...x})),...S_.slides];
-  const top=t=>`<div class="top"><button class="back" data-go="l${l}" aria-label="Back to stages">‹</button><h2>${t}</h2>${themeBtn()}</div>`;
+  const top=t=>`<div class="top"><button class="back" data-go="l${l}" aria-label="Back to stages">‹</button><h2>${t}</h2>${headerTools()}</div>`;
   function lesson(){
+    stopSpeech();
     const s=SL[slide];
     const body=s.story
-      ?`<div class="card pop"><span class="tagc">Story time</span><div class="say">${av(s.w)}<div style="flex:1;min-width:0"><div class="nm">${NAMES[s.w]}</div><h3 class="stt">${esc(s.t)}</h3></div></div><p class="stx">${rich(s.s)}</p><div class="exp"><b class="eh">Explain it!</b><div>${rich(s.n)}</div></div></div>`
-      :`<div class="card pop"><span class="tagc">Learn it</span><div class="say">${av(s.w)}<div style="flex:1;min-width:0"><div class="nm">${NAMES[s.w]}</div><div class="bubble">${fmt(s.h)}</div></div></div>${s.v?figs(s.v):''}</div>`;
+      ?`<div class="card pop"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px"><span class="tagc" style="margin:0">Story time</span>${listenBtn('sp-sl','Listen')}</div><div class="say">${av(s.w)}<div style="flex:1;min-width:0"><div class="nm">${NAMES[s.w]}</div><h3 class="stt">${esc(s.t)}</h3></div></div><p class="stx">${rich(s.s)}</p><div class="exp"><b class="eh">Explain it!</b><div>${rich(s.n)}</div></div></div>`
+      :`<div class="card pop"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px"><span class="tagc" style="margin:0">Learn it</span>${listenBtn('sp-sl','Listen')}</div><div class="say">${av(s.w)}<div style="flex:1;min-width:0"><div class="nm">${NAMES[s.w]}</div><div class="bubble">${fmt(s.h)}</div></div></div>${s.v?figs(s.v):''}</div>`;
     app.innerHTML=top(S_.title)+`<div class="dotsn">${SL.map((_,i)=>`<i class="${i===slide?'a':''}"></i>`).join('')}</div>${body}
     <div class="ctrl">${slide>0?'<button class="btn alt" id="pv" style="flex:0 0 90px">Back</button>':''}<button class="btn" id="nx">${slide<SL.length-1?'Next':'Start practice'}</button></div>`;
-    wireTheme();
-    if($('#pv'))$('#pv').onclick=()=>{slide--;lesson();scrollTo(0,0)};
-    $('#nx').onclick=()=>{if(slide<SL.length-1){slide++;lesson();scrollTo(0,0)}else practice()};
+    wireTheme();wireAudio();
+    const spTx=s.story?`${s.t}. ${s.s}. Explain it: ${s.n}`:s.h;
+    $('#sp-sl').onclick=e=>speakText(spTx,e.currentTarget);
+    if($('#pv'))$('#pv').onclick=()=>{SFX.tap();slide--;lesson();scrollTo(0,0)};
+    $('#nx').onclick=()=>{SFX.tap();if(slide<SL.length-1){slide++;lesson();scrollTo(0,0)}else practice()};
   }
   function mkQs(){
     const gens=S_.pool?shuf(POOL[l]):S_.gens;const out=[];
@@ -1455,30 +1620,37 @@ function stage(l,si){
     const qs=mkQs();let i=0,right=0,nearCount=0;const res=[];const skillRec={};const fmtRec={};
     const t0=Date.now();
     function show(){
+      stopSpeech();
       const q=qs[i];let inp=null,done=false;
-      app.innerHTML=top(S_.title)+`<div class="prog"><i style="width:${i/qs.length*100}%"></i></div><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:4px"><span>${esc(q._skill)}</span><span>Question ${i+1} of ${qs.length}</span></div>
+      app.innerHTML=top(S_.title)+`<div class="prog"><i style="width:${i/qs.length*100}%"></i></div><div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin-top:6px"><span>${esc(q._skill)}</span><span style="display:flex;align-items:center;gap:8px">${listenBtn('sp-q','Listen')}<span>${i+1} / ${qs.length}</span></span></div>
        <div class="card pop"><div class="q">${fmt(q.html)}</div>${q.vis||''}<div id="in"></div><div id="fb"></div></div><div class="ctrl"><button class="btn" id="ck" disabled>Check</button></div>`;
-      wireTheme();
+      wireTheme();wireAudio();
+      const qSp=q.html+(q.kind==='mc'?' Choices: '+q.opts.join(', '):'');
+      $('#sp-q').onclick=e=>speakText(qSp,e.currentTarget);
       const box=$('#in'),ck=$('#ck');
       const upd=()=>{ck.disabled=!ready()};
       let ready=()=>true;
       if(q.kind==='mc'){let sel=-1;box.innerHTML=`<div class="opts ${q.opts.every(o=>String(o).length<4)?'two':''}">${q.opts.map((o,j)=>`<button class="opt" data-j="${j}">${fmt(String(o))}</button>`).join('')}</div>`;
-        box.onclick=e=>{const b=e.target.closest('.opt');if(!b||done)return;sel=+b.dataset.j;box.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b));upd()};ready=()=>sel>=0;inp=()=>sel}
+        box.onclick=e=>{const b=e.target.closest('.opt');if(!b||done)return;SFX.tap();sel=+b.dataset.j;box.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b));upd()};ready=()=>sel>=0;inp=()=>sel}
       else if(q.kind==='num'){box.innerHTML=`<div class="ans"><input id="a" inputmode="decimal" autocomplete="off" aria-label="Your answer">${q.unit?`<span class="unit">${q.unit}</span>`:''}</div>`;const a=$('#a');a.oninput=upd;ready=()=>a.value.trim()!=='';inp=()=>a.value;setTimeout(()=>a.focus({preventScroll:true}),50)}
       else if(q.kind==='frac'){box.innerHTML=`<div class="ans"><div class="stack"><input id="n" inputmode="numeric" aria-label="Top number"><hr><input id="d" inputmode="numeric" aria-label="Bottom number"></div></div>`;const n=$('#n'),d=$('#d');n.oninput=d.oninput=upd;ready=()=>n.value!==''&&d.value!=='';inp=()=>({n:n.value,d:d.value});setTimeout(()=>n.focus({preventScroll:true}),50)}
       else if(q.kind==='mixed'){box.innerHTML=`<div class="ans"><input id="w" inputmode="numeric" aria-label="Whole number"><div class="stack"><input id="n" inputmode="numeric" aria-label="Top number"><hr><input id="d" inputmode="numeric" aria-label="Bottom number"></div></div>`;const w=$('#w'),n=$('#n'),d=$('#d');w.oninput=n.oninput=d.oninput=upd;ready=()=>w.value!==''&&n.value!==''&&d.value!=='';inp=()=>({w:w.value,n:n.value,d:d.value});setTimeout(()=>w.focus({preventScroll:true}),50)}
       else if(q.kind==='tap'){const sel=new Set();box.innerHTML=`<div class="figs">${fig(q.type==='bar'?bar(q.n,0,{tap:1}):pie(q.n,0,{tap:1}),'')}</div><div style="text-align:center;color:var(--muted)" id="tc">0 parts coloured</div>`;
-        box.onclick=e=>{const p=e.target.closest('[data-i]');if(!p||done)return;const k=+p.dataset.i;sel.has(k)?sel.delete(k):sel.add(k);p.classList.toggle('on',sel.has(k));p.classList.toggle('off',!sel.has(k));$('#tc').textContent=sel.size+' part'+(sel.size===1?'':'s')+' coloured';upd()};ready=()=>sel.size>0;inp=()=>sel.size}
+        box.onclick=e=>{const p=e.target.closest('[data-i]');if(!p||done)return;SFX.tap();const k=+p.dataset.i;sel.has(k)?sel.delete(k):sel.add(k);p.classList.toggle('on',sel.has(k));p.classList.toggle('off',!sel.has(k));$('#tc').textContent=sel.size+' part'+(sel.size===1?'':'s')+' coloured';upd()};ready=()=>sel.size>0;inp=()=>sel.size}
       ck.onclick=()=>{
         if(done){i++;if(i<qs.length)show();else finish();return}
         const r=q.check(inp());
-        if(r.near){nearCount++;$('#fb').innerHTML=`<div class="fb no"><b class="h">Nearly!</b>${r.note}</div>`;return}
-        done=true;res.push(r.ok);if(r.ok)right++;
+        if(r.near){nearCount++;SFX.near();$('#fb').innerHTML=`<div class="fb no"><b class="h">Nearly!</b>${r.note}</div>`;return}
+        done=true;res.push(r.ok);if(r.ok){right++;SFX.correct()}else SFX.wrong();
         if(!skillRec[q._skill])skillRec[q._skill]={r:0,t:0};skillRec[q._skill].t++;if(r.ok)skillRec[q._skill].r++;
         if(!fmtRec[q.kind])fmtRec[q.kind]={r:0,t:0};fmtRec[q.kind].t++;if(r.ok)fmtRec[q.kind].r++;
         if(q.kind==='mc')box.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true;if(j===q.sol)b.classList.add('good');else if(b.classList.contains('sel'))b.classList.add('wrong')});
         else box.querySelectorAll('input').forEach(x=>x.disabled=true);
-        $('#fb').innerHTML=r.ok?`<div class="fb ok pop"><b class="h">${pick(['Brilliant!','Well done!','Correct!','Ho ho ho, yes!','Super!'])}</b>${r.note||''}</div>`:`<div class="fb no pop"><b class="h">Not quite.</b>The answer is <b>${fmtAnsSafe(q)||''}</b>.<br>${fmt(q.ex||'')}</div>`;
+        const fbSp=r.ok?('Correct! '+(r.note||'')):('Not quite. The answer is '+(fmtAnsSafe(q)||'')+'. '+(q.ex||''));
+        $('#fb').innerHTML=r.ok
+          ?`<div class="fb ok pop"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b class="h" style="margin:0">${pick(['Brilliant!','Well done!','Correct!','Ho ho ho, yes!','Super!'])}</b>${listenBtn('sp-fb','Listen')}</div>${r.note||''}</div>`
+          :`<div class="fb no pop"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b class="h" style="margin:0">Not quite.</b>${listenBtn('sp-fb','Explain')}</div>The answer is <b>${fmtAnsSafe(q)||''}</b>.<br>${fmt(q.ex||'')}</div>`;
+        $('#sp-fb').onclick=e=>speakText(fbSp,e.currentTarget);
         ck.textContent=i<qs.length-1?'Next':'See my stars';ck.disabled=false;ck.scrollIntoView({block:'nearest'});
       };
       upd();
@@ -1489,7 +1661,10 @@ function stage(l,si){
       if(st>(prog[key]||0)){prog[key]=st;save()}
       const rec=recordAttempt(l,si,right,qs.length,st,timeSec,nearCount,skillRec,fmtRec);
       const lvlDone=L.stages.every((_,idx)=>starsOf(l,idx+1)>=1);
-      const nxt=L.stages[si]?`<button class="btn" data-go="l${l}-s${si+1}">Next stage</button>`:`<button class="btn" data-go="cert-l${l}">${lvlDone?'Get Certificate':'View Report'}</button>`;
+      const allDone=allFractionsDone();
+      const nxt=L.stages[si]
+        ?`<button class="btn" data-go="l${l}-s${si+1}">Next stage</button>`
+        :(allDone?`<button class="btn" data-go="cert">Certificate &amp; Geometry →</button>`:`<button class="btn" data-go="cert-l${l}">${lvlDone?'Get Certificate':'View Report'}</button>`);
       const who=st==3?'santa':S_.who;
       const msg=st==3?'Perfect Christmas helper!':st==2?'Great work!':st==1?'Good try. Practise once more for more stars.':'Keep going. Read the lesson again and have another go.';
       const skChips=Object.entries(skillRec).map(([k,v])=>{const p=Math.round(v.r/v.t*100);return`<span class="pill ${p>=75?'ok':p>=50?'warn':'bad'}">${esc(k)}: ${v.r}/${v.t}</span>`}).join('');
@@ -1504,19 +1679,19 @@ function stage(l,si){
         </div>
         <div class="rv">${res.map(r=>`<i class="${r?'':'n'}">${r?'✓':'✕'}</i>`).join('')}</div>
         <div class="rs-skills">${skChips}</div>
-        <div style="margin-top:14px"><button class="reset" style="font-size:14px" data-go="cert-l${l}">Open Level ${l} Certificate &amp; Analysis</button></div>
+        ${allDone?`<div class="next-journey-cta" style="margin-top:14px"><h3>🎉 Christmas Fractions Complete!</h3><p>You unlocked your Master Certificate and the <b>Geometry Journey</b>!</p><button class="btn" data-go="journey-geometry">Start Geometry Journey →</button></div>`:`<div style="margin-top:14px"><button class="reset" style="font-size:14px" data-go="cert-l${l}">Open Level ${l} Certificate &amp; Analysis</button></div>`}
       </div>
       <div class="ctrl"><button class="btn alt" id="rt">Try again</button>${nxt}</div>`;
-      wireTheme();
+      wireTheme();wireAudio();
       $('#rt').onclick=()=>practice();
-      if(st===3||lvlDone)burstConfetti();
+      if(allDone){burstConfetti();SFX.fanfare()}else if(st===3||lvlDone){burstConfetti();SFX.pass()}else if(st>=1)SFX.correct();
     }
     show();
   }
   lesson();
 }
 
-window.__t={G,LEVELS,POOL,sha256,STORY,SKILL_MAP,computeAnalysis};
+window.__t={G,LEVELS,POOL,sha256,STORY,SKILL_MAP,computeAnalysis,SFX,readGeoProgress,allFractionsDone};
 route();
 
 </script>
